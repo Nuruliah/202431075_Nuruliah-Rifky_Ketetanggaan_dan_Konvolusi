@@ -1,0 +1,1 @@
+# 202431075_Nuruliah-Rifky_Ketetanggaan_dan_Konvolusi
